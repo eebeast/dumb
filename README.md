@@ -171,3 +171,15 @@ To uninstall Dumb CLI, simply run:
 
 This will remove the binary and configuration files. Follow any instructions
 shown after running the script.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `scripts/` | Project directory |
+| `src/` | Application source code |
+| `test/` | Automated tests |
+| `deno.json` | Deno configuration and tasks |
+| `install.sh` | Source code |
+| `main.ts` | Source code |
+| `uninstall.sh` | Source code |
